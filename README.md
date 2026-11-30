@@ -34,14 +34,13 @@ MediMate AI is an AI-powered healthcare platform that provides a centralized sol
 
 ## 🛠️ Technology Stack
 
-Update this section according to the technologies actually used in the project.
 
 .Frontend: React 19, TypeScript, Vite, and Tailwind CSS
 .Backend: Python Flask REST API with SQLAlchemy
 .AI Integration: Google Gemini API (google-genai)
 .Computer Vision: Tesseract OCR (pytesseract); pypdf for PDF text extraction
 .Database: SQLite for local development; MySQL supported for deployment
-.Deployment: Netlify for the frontend; backend hosting platform not specified
+.Deployment: Netlify.
 ## 🚀 Live Demo
 
 **Website:**
@@ -75,6 +74,11 @@ Refer to the project's configuration files for the exact installation and execut
 * AI-generated guidance is for informational support and does not replace professional medical diagnosis or treatment.
 * Users should consult qualified healthcare professionals for medical concerns.
 
+
+## Architecture of website
+flowchart TD
+   
+   <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b59b4b7d-5ad6-4ee2-921e-2c6f7e9d2dfd" />
 ## 👥 Team
 
 **Hackathon:** HacXLerate 2026
