@@ -8,9 +8,8 @@ AI Health Copilot is an AI-powered healthcare assistance platform designed to ma
 
 Develop an AI-powered Personal Health Copilot that helps individuals understand, organize, and manage their healthcare journey through intelligent analysis of medical records, prescriptions, and diagnostic reports. The system uses OCR to extract medical information and AI to generate simple health summaries, explain abnormal values, and track health changes over time. It provides a unified health profile, secure medical record management, and multilingual support, including English and Telugu. It also helps individuals prepare for doctor consultations by providing meaningful health insights and organized medical history.
 
-## 💡 Proposed Solution
-
-Our solution aims to support users with AI-assisted health information, exercise guidance, and movement analysis while helping healthcare professionals review cases that may require further attention.
+## 💡 Proposed Solution:
+MediMate AI is an AI-powered healthcare platform that provides a centralized solution for managing and understanding personal health information. It allows users to upload medical reports and prescriptions in PDF or image formats, extracts important information using OCR, and generates easy-to-understand summaries using AI. The platform organizes medical records, tracks health history, compares lab results, and provides an AI health assistant with English and Telugu language support. It also offers secure health record management and helps users prepare for doctor consultations with meaningful health insights.
 
 ## ✨ Key Features
 
